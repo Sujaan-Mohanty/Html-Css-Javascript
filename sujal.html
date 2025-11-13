@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shapewear Store</title>
+    <style>
+        /* Basic styling for the body */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+        }
+        /* Styling for the header section */
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        /* Navigation bar styling */
+        nav {
+            text-align: center;
+            background-color: #444;
+            padding: 0.5rem 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: boldo;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        /* Hero section with a background image */
+        .hero {
+            background-image: url('https://via.placeholder.com/1200x400'); /* Placeholder for hero image */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        /* Products section styling */
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            padding: 2rem;
+        }
+        /* Styling for individual product cards */
+        .product-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .product-card img {
+            width: 100%; /* Ensures image fits within the card */
+            border-bottom: 1px solid #ddd;
+        }
+        .product-card h3 {
+            margin: 1rem 0 0.5rem;
+        }
+        .product-card p {
+            margin: 0.5rem 1rem;
+            font-size: 0.9rem;
+        }
+        .product-card button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            margin: 1rem;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .product-card button:hover {
+            background-color: #555;
+        }
+        /* Footer section styling */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: white;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        console.log('Page loaded successfully'); // Log to confirm the page has loaded
+    </script>
+    <header>
+        <h1>Shapewear Store</h1>
+        <p>Your destination for premium shapewear products!</p>
+    </header>
+    <nav>
+        <script>
+            console.log('Navigation loaded'); // Debug the loading of the navigation bar
+        </script>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section class="hero" id="home">
+        <script>
+            console.log('Hero section displayed'); // Debug the display of the hero section
+        </script>
+        <h1>Discover Your Perfect Fit</h1>
+        <p>Sleek, Comfortable, and Designed Just for You</p>
+    </section>
+    <section class="products" id="products">
+        <script>
+            console.log('Products section displayed'); // Log when the products section is loaded
+        </script>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300" alt="Shapewear Product 1">
+            <h3>Shapewear Classic</h3>
+            <p>Our best-selling shapewear for a smooth and flawless look.</p>
+            <p><strong>$29.99</strong></p>
+            <button onclick="console.log('Added Shapewear Classic to cart')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300" alt="Shapewear Product 2">
+            <h3>Shapewear Comfort</h3>
+            <p>Designed for all-day wear with premium materials.</p>
+            <p><strong>$34.99</strong></p>
+            <button onclick="console.log('Added Shapewear Comfort to cart')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300" alt="Shapewear Product 3">
+            <h3>Shapewear Luxe</h3>
+            <p>Elegant and effective for special occasions.</p>
+            <p><strong>$39.99</strong></p>
+            <button onclick="console.log('Added Shapewear Luxe to cart')">Add to Cart</button>
+        </div>
+    </section>
+    <footer>
+        <script>
+            console.log('Footer loaded'); // Debug the footer
+        </script>
+        <p>&copy; 2025 Shapewear Store. All rights reserved.</p>
+    </footer>
+</body>
+</html>
